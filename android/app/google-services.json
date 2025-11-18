@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "433490257223",
+    "project_id": "medicall-a1475",
+    "storage_bucket": "medicall-a1475.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:433490257223:android:968b622414566f271b5862",
+        "android_client_info": {
+          "package_name": "com.example.myfirstwtf_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDF33LG_iAChGenBhYzu7Q9JTPG2C5o3sc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
