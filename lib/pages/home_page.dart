@@ -76,7 +76,7 @@ class _HomepageState extends State<Homepage> {
         Padding(
           padding: const EdgeInsets.all(16),
           child: Image.asset(
-            "assets/map.png",
+            "assets/images/map.png",
             width: MediaQuery.sizeOf(context).width * 0.8,
             height: MediaQuery.sizeOf(context).height * 0.8,
             fit: BoxFit.cover,

@@ -19,18 +19,18 @@ class _OnboardingPageState extends State<OnboardingPage> {
       title: "Welcome to Medicall",
       subtitle:
           "We help you take ambulance request for emergency and other purposes",
-      asset: "assets/onboardingpage.png",
+      asset: "assets/images/onboardingpage.png",
     ),
     OnboardingItem(
       title: "Get emergency medical help fast",
       subtitle:
           "Wherever you are. Need urgent help? we'll connect you to the nearest hospital.",
-      asset: "assets/onboardingpage.png",
+      asset: "assets/images/onboardingpage.png",
     ),
     OnboardingItem(
       title: "Meet Worldclass Respondents",
       subtitle: "We'll connect you to world class respondents",
-      asset: "assets/onboardingpage.png",
+      asset: "assets/images/onboardingpage.png",
     ),
   ];
 

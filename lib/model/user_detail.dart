@@ -1,3 +1,7 @@
+import 'package:json_annotation/json_annotation.dart';
+part 'user_detail.g.dart';
+
+@JsonSerializable()
 class UserDetail {
   const UserDetail({
     required this.name,
@@ -14,4 +18,9 @@ class UserDetail {
   final String phoneNumber;
   final String address;
   final String occupation;
+
+  factory UserDetail.fromJson(Map <String, dynamic> json) => _$UserDetailFromJson(json);
+
+Map<String, dynamic> toJson() => _$UserDetailToJson(this);
 }
+
